@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>InnoTech 2025 — Annual Tech Conference</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Sticky Header & Anchor Navigation -->
+  <header class="site-header">
+    <div class="container nav-wrapper">
+      <a href="#hero" class="logo">InnoTech <span>2025</span></a>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#speakers">Speakers</a></li>
+          <li><a href="#register">Register</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" role="region" aria-labelledby="hero-title" class="hero">
+      <div class="container hero-content">
+        <p class="event-meta">October 18, 2025 &bull; Main Auditorium &amp; Tech Park</p>
+        <h1 id="hero-title">InnoTech 2025 Conference</h1>
+        <p class="hero-subtitle">
+          A full-day developer conference exploring practical AI systems, modern web architecture, and cloud engineering.
+        </p>
+        <div class="hero-actions">
+          <a href="#register" class="btn btn-primary">Reserve Your Seat</a>
+          <a href="#schedule" class="btn btn-secondary">View 1-Day Schedule</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 1-Day Schedule Section with CSS Timeline -->
+    <section id="schedule" role="region" aria-labelledby="schedule-title" class="section">
+      <div class="container">
+        <h2 id="schedule-title" class="section-title">Event Schedule (Day 1)</h2>
+        <p class="section-desc">Full-day agenda &mdash; Saturday, October 18, 2025</p>
+
+        <div class="timeline">
+          <div class="timeline-item">
+            <span class="time">09:00 AM &ndash; 09:45 AM</span>
+            <h3>Registration &amp; Opening Keynote</h3>
+            <p>Welcome address and keynote on building reliable software systems at scale by Dr. Aarav Sharma.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">10:00 AM &ndash; 11:00 AM</span>
+            <h3>Designing Low-Latency Web Applications</h3>
+            <p>Practical browser rendering and performance patterns with Meera Nair.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">11:15 AM &ndash; 12:15 PM</span>
+            <h3>Applied Machine Learning in Production</h3>
+            <p>Moving models from notebooks to monitored APIs with Rohan Verma.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">12:15 PM &ndash; 01:30 PM</span>
+            <h3>Networking Lunch Break</h3>
+            <p>Complimentary lunch and open community table discussions in the atrium.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">01:30 PM &ndash; 02:30 PM</span>
+            <h3>Zero-Trust Security for Modern APIs</h3>
+            <p>Authentication, token hygiene, and threat modeling by Ananya Kulkarni.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">02:45 PM &ndash; 03:45 PM</span>
+            <h3>Cloud Cost Optimization &amp; Containers</h3>
+            <p>Right-sizing workloads and simplifying deployments with Vikramaditya Rao.</p>
+          </div>
+
+          <div class="timeline-item">
+            <span class="time">04:00 PM &ndash; 05:00 PM</span>
+            <h3>Panel: Engineering Careers &amp; Closing Remarks</h3>
+            <p>Live Q&amp;A with all speakers moderated by Sneha Iyer, followed by closing notes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Speakers Section (6 Speakers, Subtle Hover Transition) -->
+    <section id="speakers" role="region" aria-labelledby="speakers-title" class="section section-alt">
+      <div class="container">
+        <h2 id="speakers-title" class="section-title">Featured Speakers</h2>
+        <p class="section-desc">Industry practitioners leading sessions at InnoTech 2025</p>
+
+        <div class="speakers-grid">
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-1.jpg" alt="Dr. Aarav Sharma" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">AS</span>
+            </div>
+            <h3>Dr. Aarav Sharma</h3>
+            <p class="speaker-role">Principal Architect, CloudCore</p>
+            <p class="speaker-topic">Keynote: Reliable Systems at Scale</p>
+          </article>
+
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-2.jpg" alt="Meera Nair" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">MN</span>
+            </div>
+            <h3>Meera Nair</h3>
+            <p class="speaker-role">Staff Frontend Engineer, WebGrid</p>
+            <p class="speaker-topic">Low-Latency Web Applications</p>
+          </article>
+
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-3.jpg" alt="Rohan Verma" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">RV</span>
+            </div>
+            <h3>Rohan Verma</h3>
+            <p class="speaker-role">Lead ML Engineer, DataPulse</p>
+            <p class="speaker-topic">Applied ML in Production</p>
+          </article>
+
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-4.jpg" alt="Ananya Kulkarni" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">AK</span>
+            </div>
+            <h3>Ananya Kulkarni</h3>
+            <p class="speaker-role">Security Lead, ShieldNet</p>
+            <p class="speaker-topic">Zero-Trust Security for APIs</p>
+          </article>
+
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-5.jpg" alt="Vikramaditya Rao" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">VR</span>
+            </div>
+            <h3>Vikramaditya Rao</h3>
+            <p class="speaker-role">DevOps Director, InfraScale</p>
+            <p class="speaker-topic">Cloud Cost &amp; Containers</p>
+          </article>
+
+          <article class="speaker-card">
+            <div class="avatar">
+              <img src="images/speaker-6.jpg" alt="Sneha Iyer" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+              <span class="avatar-initials">SI</span>
+            </div>
+            <h3>Sneha Iyer</h3>
+            <p class="speaker-role">Engineering Manager, TechFlow</p>
+            <p class="speaker-topic">Panel Moderator &amp; Career Q&amp;A</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Registration Form Section -->
+    <section id="register" role="region" aria-labelledby="register-title" class="section">
+      <div class="container form-container">
+        <h2 id="register-title" class="section-title">Register for InnoTech 2025</h2>
+        <p class="section-desc">Fill in your details below to reserve your conference pass.</p>
+
+        <form id="registration-form" class="reg-form">
+          <div class="form-group">
+            <label for="full-name">Full Name</label>
+            <input type="text" id="full-name" name="fullName" placeholder="e.g., Ashutosh Pandey" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="e.g., name@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="organization">College / Company</label>
+            <input type="text" id="organization" name="organization" placeholder="Enter your college or company name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="track">Preferred Track</label>
+            <select id="track" name="track">
+              <option value="all">Full Day Access (All Tracks)</option>
+              <option value="web">Web &amp; Frontend Engineering</option>
+              <option value="ai">AI &amp; Machine Learning</option>
+              <option value="cloud">Cloud &amp; Security</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label for="notes">Questions or Notes (Optional)</label>
+            <textarea id="notes" name="notes" rows="3" placeholder="Any accessibility requirements or speaker questions..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block">Complete Registration</button>
+          <p id="form-message" class="form-message" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-wrapper">
+      <p>&copy; 2025 InnoTech Conference. All rights reserved.</p>
+      <a href="#hero">Back to Top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
